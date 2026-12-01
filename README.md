@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @paweljurczak
-- 👀 I’m interested in BI, Data Analytics, Crypto
+- 👀 I’m interested in BI, Data Analytics
 - 📫 How to reach me : pajurczak@gmail.com
 
 <!---
